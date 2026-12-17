@@ -1,0 +1,289 @@
+dataset,rule,variable,share
+maize,"Blocked CV, 1-SE rule",year,1.0
+maize,"Blocked CV, 1-SE rule",tavg_mean,0.9
+maize,"Blocked CV, 1-SE rule",season_days,0.9
+maize,"Blocked CV, 1-SE rule",ndvi_mean,0.9
+maize,"Blocked CV, 1-SE rule",ndvi_p90,0.8
+maize,"Blocked CV, 1-SE rule",prec_total,0.5
+maize,"Blocked CV, 1-SE rule",cwb_total,0.4
+maize,"Blocked CV, 1-SE rule",et0_total,0.3
+maize,"Blocked CV, 1-SE rule",rad_mean,0.3
+maize,"Blocked CV, 1-SE rule",bulk_density,0.3
+maize,"Blocked CV, 1-SE rule",fpar_mean,0.3
+maize,"Blocked CV, 1-SE rule",awc,0.3
+maize,"Blocked CV, 1-SE rule",fpar_max,0.2
+maize,"Blocked CV, 1-SE rule",sos,0.2
+maize,"Blocked CV, 1-SE rule",rsm_mean,0.2
+maize,"Blocked CV, 1-SE rule",ssm_mean,0.1
+maize,"Blocked CV, 1-SE rule",eos,0.1
+maize,"Blocked CV, 1-SE rule",tmax_days_gt30,0.1
+maize,"Blocked CV, best score",tavg_mean,1.0
+maize,"Blocked CV, best score",year,1.0
+maize,"Blocked CV, best score",season_days,1.0
+maize,"Blocked CV, best score",ndvi_mean,1.0
+maize,"Blocked CV, best score",ndvi_p90,0.9
+maize,"Blocked CV, best score",prec_total,0.7
+maize,"Blocked CV, best score",rad_mean,0.7
+maize,"Blocked CV, best score",et0_total,0.7
+maize,"Blocked CV, best score",eos,0.5
+maize,"Blocked CV, best score",fpar_max,0.5
+maize,"Blocked CV, best score",fpar_mean,0.5
+maize,"Blocked CV, best score",sos,0.5
+maize,"Blocked CV, best score",cwb_total,0.5
+maize,"Blocked CV, best score",ssm_mean,0.4
+maize,"Blocked CV, best score",tmax_days_gt30,0.4
+maize,"Blocked CV, best score",awc,0.4
+maize,"Blocked CV, best score",rsm_mean,0.3
+maize,"Blocked CV, best score",ctrl_noise,0.3
+maize,"Blocked CV, best score",bulk_density,0.3
+maize,"Blocked CV, best score",tmax_mean,0.2
+maize,"Blocked CV, best score",drainage_class,0.1
+maize,Boruta,tavg_mean,1.0
+maize,Boruta,tmax_mean,1.0
+maize,Boruta,tmax_days_gt30,1.0
+maize,Boruta,prec_total,1.0
+maize,Boruta,rad_mean,1.0
+maize,Boruta,cwb_total,1.0
+maize,Boruta,et0_total,1.0
+maize,Boruta,ssm_mean,1.0
+maize,Boruta,rsm_mean,1.0
+maize,Boruta,awc,1.0
+maize,Boruta,bulk_density,1.0
+maize,Boruta,drainage_class,1.0
+maize,Boruta,year,1.0
+maize,Boruta,ndvi_mean,1.0
+maize,Boruta,ndvi_max,1.0
+maize,Boruta,ndvi_p90,1.0
+maize,Boruta,fpar_mean,1.0
+maize,Boruta,fpar_max,1.0
+maize,Boruta,sos,1.0
+maize,Boruta,eos,1.0
+maize,Boruta,season_days,1.0
+maize,Boruta,ctrl_label,1.0
+maize,Boruta,ctrl_noise,0.2
+maize,"Random CV, best score",awc,1.0
+maize,"Random CV, best score",eos,1.0
+maize,"Random CV, best score",year,1.0
+maize,"Random CV, best score",tavg_mean,1.0
+maize,"Random CV, best score",sos,1.0
+maize,"Random CV, best score",bulk_density,0.9
+maize,"Random CV, best score",ctrl_label,0.9
+maize,"Random CV, best score",fpar_max,0.8
+maize,"Random CV, best score",ndvi_p90,0.7
+maize,"Random CV, best score",rad_mean,0.6
+maize,"Random CV, best score",rsm_mean,0.5
+maize,"Random CV, best score",ndvi_mean,0.5
+maize,"Random CV, best score",season_days,0.5
+maize,"Random CV, best score",cwb_total,0.4
+maize,"Random CV, best score",ssm_mean,0.4
+maize,"Random CV, best score",et0_total,0.4
+maize,"Random CV, best score",fpar_mean,0.3
+maize,"Random CV, best score",tmax_days_gt30,0.3
+maize,"Random CV, best score",drainage_class,0.2
+maize,"Random CV, best score",prec_total,0.2
+maize,"Random CV, best score",tmax_mean,0.2
+maize,"Random CV, best score",ndvi_max,0.1
+maize,Stability selection (XGBoost),tavg_mean,1.0
+maize,Stability selection (XGBoost),eos,0.9
+maize,Stability selection (XGBoost),sos,0.6
+maize,Stability selection (lasso),tavg_mean,1.0
+maize,Stability selection (lasso),year,0.8
+maize,Stability selection (lasso),tmax_days_gt30,0.6
+maize,Stability selection (lasso),et0_total,0.1
+maize,TG-FS,year,1.0
+maize,TG-FS,ndvi_mean,1.0
+maize,TG-FS,et0_total,0.9
+maize,TG-FS,rad_mean,0.8
+maize,TG-FS,ndvi_p90,0.6
+maize,TG-FS,ndvi_max,0.5
+maize,TG-FS,tavg_mean,0.4
+maize,TG-FS,cwb_total,0.4
+maize,TG-FS,prec_total,0.3
+maize,TG-FS,tmax_days_gt30,0.1
+maize,TG-FS,season_days,0.1
+maize,TG-FS + ForwardStop,year,1.0
+maize,TG-FS + ForwardStop,ndvi_mean,1.0
+maize,TG-FS + ForwardStop,et0_total,0.9
+maize,TG-FS + ForwardStop,rad_mean,0.8
+maize,TG-FS + ForwardStop,cwb_total,0.8
+maize,TG-FS + ForwardStop,ndvi_p90,0.6
+maize,TG-FS + ForwardStop,fpar_mean,0.6
+maize,TG-FS + ForwardStop,tavg_mean,0.5
+maize,TG-FS + ForwardStop,ndvi_max,0.5
+maize,TG-FS + ForwardStop,prec_total,0.3
+maize,TG-FS + ForwardStop,fpar_max,0.3
+maize,TG-FS + ForwardStop,tmax_days_gt30,0.2
+maize,TG-FS + ForwardStop,season_days,0.2
+maize,TG-FS + ForwardStop,sos,0.1
+maize,TG-FS v1,year,1.0
+maize,TG-FS v1,ndvi_mean,1.0
+maize,TG-FS v1,et0_total,0.9
+maize,TG-FS v1,rad_mean,0.9
+maize,TG-FS v1,tavg_mean,0.7
+maize,TG-FS v1,ndvi_p90,0.6
+maize,TG-FS v1,cwb_total,0.4
+maize,TG-FS v1,prec_total,0.3
+maize,TG-FS v1,fpar_mean,0.2
+maize,TG-FS v1,fpar_max,0.2
+maize,TG-FS v1,tmax_days_gt30,0.2
+maize,TG-FS v1,ndvi_max,0.2
+maize,TG-FS v1,season_days,0.2
+maize,TG-FS v1,sos,0.1
+wheat,"Blocked CV, 1-SE rule",year,1.0
+wheat,"Blocked CV, 1-SE rule",eos,0.8
+wheat,"Blocked CV, 1-SE rule",et0_total,0.6
+wheat,"Blocked CV, 1-SE rule",tavg_mean,0.6
+wheat,"Blocked CV, 1-SE rule",fpar_max,0.6
+wheat,"Blocked CV, 1-SE rule",prec_total,0.6
+wheat,"Blocked CV, 1-SE rule",sos,0.5
+wheat,"Blocked CV, 1-SE rule",rad_mean,0.4
+wheat,"Blocked CV, 1-SE rule",ssm_mean,0.3
+wheat,"Blocked CV, 1-SE rule",fpar_mean,0.3
+wheat,"Blocked CV, 1-SE rule",season_days,0.2
+wheat,"Blocked CV, 1-SE rule",cwb_total,0.2
+wheat,"Blocked CV, 1-SE rule",tmax_mean,0.1
+wheat,"Blocked CV, 1-SE rule",awc,0.1
+wheat,"Blocked CV, best score",year,1.0
+wheat,"Blocked CV, best score",eos,0.9
+wheat,"Blocked CV, best score",prec_total,0.9
+wheat,"Blocked CV, best score",tavg_mean,0.7
+wheat,"Blocked CV, best score",fpar_max,0.7
+wheat,"Blocked CV, best score",et0_total,0.6
+wheat,"Blocked CV, best score",sos,0.6
+wheat,"Blocked CV, best score",fpar_mean,0.6
+wheat,"Blocked CV, best score",rad_mean,0.5
+wheat,"Blocked CV, best score",season_days,0.4
+wheat,"Blocked CV, best score",cwb_total,0.4
+wheat,"Blocked CV, best score",ssm_mean,0.4
+wheat,"Blocked CV, best score",tmax_mean,0.3
+wheat,"Blocked CV, best score",bulk_density,0.3
+wheat,"Blocked CV, best score",rsm_mean,0.3
+wheat,"Blocked CV, best score",awc,0.3
+wheat,"Blocked CV, best score",tmax_days_gt30,0.3
+wheat,"Blocked CV, best score",ctrl_noise,0.2
+wheat,"Blocked CV, best score",ndvi_mean,0.2
+wheat,"Blocked CV, best score",drainage_class,0.2
+wheat,Boruta,tavg_mean,1.0
+wheat,Boruta,rad_mean,1.0
+wheat,Boruta,awc,1.0
+wheat,Boruta,year,1.0
+wheat,Boruta,fpar_max,1.0
+wheat,Boruta,sos,1.0
+wheat,Boruta,eos,1.0
+wheat,Boruta,tmax_mean,0.9
+wheat,Boruta,et0_total,0.9
+wheat,Boruta,fpar_mean,0.9
+wheat,Boruta,season_days,0.9
+wheat,Boruta,tmax_days_gt30,0.8
+wheat,Boruta,prec_total,0.8
+wheat,Boruta,cwb_total,0.8
+wheat,Boruta,ssm_mean,0.8
+wheat,Boruta,rsm_mean,0.8
+wheat,Boruta,bulk_density,0.8
+wheat,Boruta,ndvi_mean,0.8
+wheat,Boruta,ndvi_max,0.8
+wheat,Boruta,ndvi_p90,0.8
+wheat,Boruta,ctrl_label,0.8
+wheat,Boruta,drainage_class,0.7
+wheat,"Random CV, best score",sos,1.0
+wheat,"Random CV, best score",awc,1.0
+wheat,"Random CV, best score",year,1.0
+wheat,"Random CV, best score",bulk_density,1.0
+wheat,"Random CV, best score",eos,1.0
+wheat,"Random CV, best score",ctrl_label,0.9
+wheat,"Random CV, best score",fpar_max,0.9
+wheat,"Random CV, best score",tavg_mean,0.8
+wheat,"Random CV, best score",rad_mean,0.8
+wheat,"Random CV, best score",season_days,0.8
+wheat,"Random CV, best score",rsm_mean,0.7
+wheat,"Random CV, best score",fpar_mean,0.7
+wheat,"Random CV, best score",cwb_total,0.6
+wheat,"Random CV, best score",ndvi_mean,0.6
+wheat,"Random CV, best score",ssm_mean,0.4
+wheat,"Random CV, best score",et0_total,0.4
+wheat,"Random CV, best score",prec_total,0.4
+wheat,"Random CV, best score",drainage_class,0.3
+wheat,"Random CV, best score",tmax_days_gt30,0.3
+wheat,"Random CV, best score",ndvi_p90,0.2
+wheat,"Random CV, best score",ctrl_noise,0.2
+wheat,"Random CV, best score",tmax_mean,0.1
+wheat,Stability selection (XGBoost),sos,1.0
+wheat,Stability selection (XGBoost),tavg_mean,0.5
+wheat,Stability selection (lasso),fpar_max,0.9
+wheat,Stability selection (lasso),year,0.9
+wheat,Stability selection (lasso),ndvi_max,0.2
+wheat,Stability selection (lasso),tmax_days_gt30,0.1
+wheat,TG-FS,year,1.0
+wheat,TG-FS,et0_total,0.8
+wheat,TG-FS,prec_total,0.6
+wheat,TG-FS,cwb_total,0.5
+wheat,TG-FS,eos,0.4
+wheat,TG-FS,tmax_days_gt30,0.3
+wheat,TG-FS,fpar_mean,0.3
+wheat,TG-FS,tavg_mean,0.2
+wheat,TG-FS,rad_mean,0.2
+wheat,TG-FS,fpar_max,0.1
+wheat,TG-FS,sos,0.1
+wheat,TG-FS + ForwardStop,year,1.0
+wheat,TG-FS + ForwardStop,et0_total,0.9
+wheat,TG-FS + ForwardStop,prec_total,0.8
+wheat,TG-FS + ForwardStop,eos,0.7
+wheat,TG-FS + ForwardStop,fpar_mean,0.6
+wheat,TG-FS + ForwardStop,tavg_mean,0.5
+wheat,TG-FS + ForwardStop,cwb_total,0.5
+wheat,TG-FS + ForwardStop,rad_mean,0.4
+wheat,TG-FS + ForwardStop,tmax_days_gt30,0.3
+wheat,TG-FS + ForwardStop,fpar_max,0.1
+wheat,TG-FS + ForwardStop,sos,0.1
+wheat,TG-FS + ForwardStop,drainage_class,0.1
+wheat,TG-FS + ForwardStop,rsm_mean,0.1
+wheat,TG-FS v1,year,1.0
+wheat,TG-FS v1,et0_total,0.7
+wheat,TG-FS v1,cwb_total,0.5
+wheat,TG-FS v1,tmax_days_gt30,0.4
+wheat,TG-FS v1,prec_total,0.3
+wheat,TG-FS v1,eos,0.3
+wheat,TG-FS v1,fpar_max,0.2
+wheat,TG-FS v1,fpar_mean,0.2
+wheat,TG-FS v1,tavg_mean,0.1
+wheat,TG-FS v1,sos,0.1
+fao,"Blocked CV, 1-SE rule",log_pest,1.0
+fao,"Blocked CV, 1-SE rule",temp,0.8
+fao,"Blocked CV, 1-SE rule",country,0.7
+fao,"Blocked CV, 1-SE rule",Year,0.5
+fao,"Blocked CV, 1-SE rule",rain,0.1
+fao,"Blocked CV, best score",log_pest,1.0
+fao,"Blocked CV, best score",temp,1.0
+fao,"Blocked CV, best score",Year,1.0
+fao,"Blocked CV, best score",country,1.0
+fao,"Blocked CV, best score",rain,0.7
+fao,"Blocked CV, best score",ctrl_noise,0.6
+fao,"Blocked CV, best score",ctrl_label,0.1
+fao,Boruta,temp,1.0
+fao,Boruta,rain,1.0
+fao,Boruta,log_pest,1.0
+fao,Boruta,Year,1.0
+fao,Boruta,country,1.0
+fao,Boruta,ctrl_label,1.0
+fao,"Random CV, best score",rain,1.0
+fao,"Random CV, best score",ctrl_label,1.0
+fao,"Random CV, best score",log_pest,1.0
+fao,"Random CV, best score",temp,1.0
+fao,"Random CV, best score",Year,1.0
+fao,"Random CV, best score",country,1.0
+fao,"Random CV, best score",ctrl_noise,0.2
+fao,Stability selection (lasso),country,1.0
+fao,Stability selection (lasso),log_pest,1.0
+fao,Stability selection (lasso),temp,0.4
+fao,TG-FS,Year,1.0
+fao,TG-FS,log_pest,0.6
+fao,TG-FS,country,0.1
+fao,TG-FS + ForwardStop,Year,1.0
+fao,TG-FS + ForwardStop,log_pest,1.0
+fao,TG-FS + ForwardStop,country,0.7
+fao,TG-FS + ForwardStop,temp,0.6
+fao,TG-FS + ForwardStop,ctrl_noise,0.2
+fao,TG-FS v1,Year,0.9
+fao,TG-FS v1,log_pest,0.8
+fao,TG-FS v1,country,0.2
+fao,TG-FS v1,temp,0.1

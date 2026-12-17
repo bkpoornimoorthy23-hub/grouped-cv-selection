@@ -1,0 +1,7 @@
+python>=3.11
+numpy
+pandas>=2.3
+scipy>=1.16
+scikit-learn==1.9.1
+xgboost==3.4.1
+matplotlib

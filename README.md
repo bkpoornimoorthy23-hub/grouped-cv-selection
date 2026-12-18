@@ -11,14 +11,14 @@ The test builds on the companion study of model-comparison tests for grouped dat
 | File | Manuscript section |
 |---|---|
 | `scripts/tgfs2.py` | 3.2–3.3: TG-FS, its admission test (`step_tests`), the ablations (`aug_nomax`, `aug_eqw`, `aug_fold`), the earlier one-partition sign-flip rule (`old`) and ForwardStop (`forward_stop`) |
-| `scripts/baselines2.py` | 3.5: stability selection with XGBoost and region-blocked half-samples, and Boruta |
+| `scripts/baselines2.py` | 3.4: stability selection with XGBoost and region-blocked half-samples, and Boruta |
 | `scripts/tgfs_v1.py` | Earlier TG-FS and the comparison rules (best score under random or blocked CV, one-standard-error rule, lasso stability selection); held-out R² |
-| `scripts/calib_beta.py` | 3.4: strength of the hard null, the β at which a candidate's expected out-of-region gain is zero |
-| `scripts/sim_step.py` | 3.4, 4.1: error rate of one selection step with only useless candidates left (Table 1, Figure 2) |
-| `scripts/sim_synth2.py` | 3.5, 4.2: selection on synthetic grouped data (cells `signal`, `null`, `signal2000`) (Table 2, Figure 3) |
-| `scripts/sim_semi2.py` | 3.5, 4.3: semi-synthetic CY-Bench data with a planted signal and planted controls (Table 3) |
-| `scripts/real_rep2.py` | 3.6, 4.4: CY-Bench maize and wheat and FAO data, ten replicates each, with a planted noise column and a planted region label |
-| `scripts/summ_step.py`, `summ_select.py`, `summ_real.py` | Summary tables (`step_summary.csv`, `select_synth_summary.csv`, `select_semi_summary.csv`, `select_real_summary.csv`, `select_real_vars.csv`) |
+| `scripts/calib_beta.py` | 3.5, Table S1: strength of the hard null, the β at which a candidate's expected out-of-region gain is zero |
+| `scripts/sim_step.py` | 3.5, 4.1: error rate of one selection step with only useless candidates left (Table 2, Figure 2, Table S2) |
+| `scripts/sim_synth2.py` | 3.6, 4.2: selection on synthetic grouped data (cells `signal`, `null`, `signal2000`) (Table 3, Figure 3, Table S3) |
+| `scripts/sim_semi2.py` | 3.6, 4.3: semi-synthetic CY-Bench data with a planted signal and planted controls (Table 4, Table S4) |
+| `scripts/real_rep2.py` | 3.6, 4.4, 5.3: CY-Bench maize and wheat and FAO data, ten replicates each, with a planted noise column and a planted region label |
+| `scripts/summ_step.py`, `summ_select.py`, `summ_real.py` | Summary tables (`step_summary.csv`, `select_synth_summary.csv`, `select_semi_summary.csv`, `select_real_summary.csv`, `select_real_vars.csv`, `select_real_paired.csv`) |
 | `scripts/fig_tgfs.py`, `fig_step.py`, `fig_real.py` | Figures 1–4 |
 | `scripts/00_build_cybench_season_features.py`, `00_build_fao_model.py` | Input tables (run once) |
 | `scripts/run_all.sh` | All runs in order, with the replicate counts used |
@@ -41,7 +41,7 @@ pip install -r requirements.txt
 bash scripts/run_all.sh
 ```
 
-Each simulation script appends one row per replicate and rule to a CSV in `outputs/` and skips rows already saved, so an interrupted run resumes. On one core a TG-FS run takes about 8 minutes per synthetic replicate and about 14 minutes per real-data replicate; `kaggle/run_job.py N` runs job N on four cores.
+Each simulation script appends one row per replicate and rule to a CSV in `outputs/` and skips rows already saved, so an interrupted run resumes. On one core a TG-FS run takes about 8 minutes per synthetic replicate and 5–45 minutes per real-data replicate (FAO to CY-Bench maize); `kaggle/run_job.py N` runs job N on four cores.
 
 All models are XGBoost with 100 trees, maximum depth 4 and learning rate 0.1, one thread. Seeds are fixed per replicate, so the scripts reproduce the reported numbers; the summary scripts rebuild the manuscript's tables exactly from the files in `outputs/` and `results_v1/`.
 

@@ -1,6 +1,6 @@
 # Test-gated forward selection for grouped crop-yield data
 
-Analysis code for the manuscript *"Which variables transfer? Test-gated forward selection for grouped crop-yield data"*.
+Analysis code for the manuscript *"Selecting variables that transfer to unseen regions: test-gated forward selection for grouped crop-yield data"*.
 
 TG-FS (test-gated forward selection) adds candidate variables one at a time, as spatial forward selection does, but admits a variable only when a one-sided max-t test on held-out regions shows that it lowers out-of-region prediction error. The test uses ten region-blocked cross-validation partitions, region-level loss reductions weighted by record count, a variance that adds the between-region and between-partition parts, and the maximum over all candidates at the step (Monte Carlo, 20,000 draws). A ForwardStop variant targets the false discovery rate along the selection path.
 

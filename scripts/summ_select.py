@@ -16,10 +16,13 @@ for cell in ["signal", "null", "signal2000"]:
     old = pd.read_csv(os.path.join(V1_DIR, f"synth_{cell}.csv")) if cell != "signal2000" else pd.DataFrame()
     if len(old): old = old[old.method.isin(["tgfs_t", "score_random", "score_blocked", "se_blocked", "stabsel"])]
     d = pd.concat([new, old], ignore_index=True); d["rule"] = d.method.map(NAME); d = d[d.rule.notna()]
-    d["n_false"] = d.n_null + d.n_label; d["fdp"] = np.where(d.n_selected > 0, d.n_false / d.n_selected.clip(lower=1), 0)
+    # in the global-null cell the s- and w-columns have no effect, so every selected variable is false
+    d["n_false"] = d.n_selected if cell == "null" else d.n_null + d.n_label
+    d["fdp"] = np.where(d.n_selected > 0, d.n_false / d.n_selected.clip(lower=1), 0)
     for r, g in d.groupby("rule"):
         n = len(g); k = int((g.n_false > 0).sum()); lo, hi = wil(k, n)
-        rows.append(dict(cell=cell, rule=r, runs=n, strong_found=g.n_strong.mean() / 3, weak_found=g.n_weak.mean() / 3,
+        sf = np.nan if cell == "null" else g.n_strong.mean() / 3; wf = np.nan if cell == "null" else g.n_weak.mean() / 3
+        rows.append(dict(cell=cell, rule=r, runs=n, strong_found=sf, weak_found=wf,
                          any_false=k / n, any_false_lo=lo, any_false_hi=hi, mean_false=g.n_false.mean(),
                          mean_label=g.n_label.mean(), fdp=g.fdp.mean(), n_selected=g.n_selected.mean(),
                          r2=g.holdout_r2.mean(), r2_sd=g.holdout_r2.std(), oracle_r2=g.oracle_r2.mean(),

@@ -23,3 +23,16 @@ for ds in ["maize", "wheat", "fao"]:
 S = pd.DataFrame(rows); S["o"] = S.rule.map(ORDER.index); S = S.sort_values(["dataset", "o"]).drop(columns="o")
 S.to_csv(os.path.join(H, "select_real_summary.csv"), index=False); pd.DataFrame(freq).to_csv(os.path.join(H, "select_real_vars.csv"), index=False)
 pd.set_option("display.width", 200); print(S.round(3).to_string(index=False))
+
+# paired held-out R² differences on the same replicates (blocked best-score minus TG-FS rule), with t intervals
+from scipy import stats
+pr = []
+for ds in ("maize", "wheat", "fao"):
+    new = pd.read_csv(os.path.join(H, f"real2_{ds}.csv")); old = pd.read_csv(os.path.join(V1_DIR, f"realrep_{ds}.csv"))
+    b = old[old.method == "score_blocked"].set_index("rep").holdout_r2
+    for m, lab in (("aug", "TG-FS"), ("aug_fs", "TG-FS + ForwardStop")):
+        d = (b - new[new.method == m].set_index("rep").holdout_r2).dropna(); n = len(d)
+        h = stats.t.ppf(0.975, n - 1) * d.std(ddof=1) / np.sqrt(n)
+        pr.append(dict(dataset=ds, rule=lab, n=n, gap=d.mean(), sd=d.std(ddof=1), lo=d.mean() - h, hi=d.mean() + h, tgfs_better=int((d < 0).sum())))
+pd.DataFrame(pr).to_csv(os.path.join(H, "select_real_paired.csv"), index=False)
+print(pd.DataFrame(pr).round(4).to_string(index=False))
